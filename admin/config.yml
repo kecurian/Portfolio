@@ -10,8 +10,8 @@ backend:
 media_folder: images/uploads
 public_folder: images/uploads
 
-site_url: https://YOUR-SITE.pages.dev    # <- optional: your live address, used for the "View site" link
-display_url: https://YOUR-SITE.pages.dev
+site_url: https://mahijaprinandy.pages.dev/    # <- optional: your live address, used for the "View site" link
+display_url: https://mahijaprinandy.pages.dev/
 
 collections:
   - name: site
