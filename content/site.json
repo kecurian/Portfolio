@@ -1,10 +1,10 @@
 {
   "theme": {
     "works_layout": "strip",
-    "auto_scroll": "slow",
-    "font": "helvetica",
+    "auto_scroll": "medium",
+    "font": "inter",
     "size": "14",
-    "hello_style": "large",
+    "hello_style": "logo",
     "background": "#ffffff",
     "text": "#0a0a0a",
     "muted": "#8c8c8c",
@@ -81,8 +81,8 @@
     }
   ],
   "contact": {
-    "heading": "Let’s work together",
-    "text": "I’m looking for a brand, marketing or business development internship from January to October 2027. Say hi by email or LinkedIn."
+    "heading": "Let’s work together!",
+    "text": "Find me through the links below"
   },
   "meta": {
     "title": "Mahija (Ian) Prinandy — Brand, Business & Design",
