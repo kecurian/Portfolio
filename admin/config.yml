@@ -3,7 +3,7 @@
 
 backend:
   name: github
-  repo: mahijaprinandy/portfolio   # <- change this, e.g. mahijaprinandy/portfolio
+  repo: kecurian/Portfolio   # <- change this, e.g. mahijaprinandy/portfolio
   branch: main
 
 # Where uploaded photos go, and how the site links to them
