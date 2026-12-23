@@ -1,0 +1,233 @@
+# Admin page settings (Sveltia CMS).
+# The only lines you must change are under "backend": put in your GitHub username and repository name.
+
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/portfolio   # <- change this, e.g. mahijaprinandy/portfolio
+  branch: main
+
+# Where uploaded photos go, and how the site links to them
+media_folder: images/uploads
+public_folder: images/uploads
+
+site_url: https://YOUR-SITE.pages.dev    # <- optional: your live address, used for the "View site" link
+display_url: https://YOUR-SITE.pages.dev
+
+collections:
+  - name: site
+    label: Website
+    format: json
+    editor:
+      preview: false
+    files:
+
+      # ---------------- 1. Profile, text and look ----------------
+      - name: settings
+        label: Profile, text & look
+        file: content/site.json
+        fields:
+          - label: Look & layout
+            name: theme
+            widget: object
+            collapsed: false
+            fields:
+              - label: Works layout
+                name: works_layout
+                widget: select
+                hint: "Strip = side-scrolling row like the reference. Grid = three staggered columns. List = text rows with a photo preview on hover."
+                options:
+                  - { label: "Strip (side-scrolling)", value: strip }
+                  - { label: "Grid (3 staggered columns)", value: grid }
+                  - { label: "List (text with hover preview)", value: list }
+              - label: Auto-scroll (Strip layout)
+                name: auto_scroll
+                widget: select
+                hint: "Makes the strip slide by itself in an endless loop. It pauses when the mouse is over it."
+                options:
+                  - { label: "Off", value: "off" }
+                  - { label: Slow, value: slow }
+                  - { label: Medium, value: medium }
+                  - { label: Fast, value: fast }
+              - label: Font
+                name: font
+                widget: select
+                options:
+                  - { label: "Inter (clean, like the reference)", value: inter }
+                  - { label: "Space Grotesk (techy, quirky)", value: grotesk }
+                  - { label: "DM Sans (soft, friendly)", value: dm }
+                  - { label: "IBM Plex Sans + Mono (studio feel)", value: plex }
+                  - { label: "Instrument Serif headings + Inter (editorial)", value: serif }
+                  - { label: "Syne headings + Inter (bold, artsy)", value: syne }
+                  - { label: "Helvetica (classic, no download)", value: helvetica }
+              - label: Text size (px)
+                name: size
+                widget: select
+                options: ["13", "14", "15", "16", "17"]
+              - label: Top-left mark
+                name: hello_style
+                widget: select
+                hint: "Large = big 'Hi!' text. Logo = your uploaded image (for example a hand-drawn 'Hi!'). Name = your name in small text."
+                options:
+                  - { label: "Large text", value: large }
+                  - { label: "Logo image", value: logo }
+                  - { label: "Name only", value: name }
+              - { label: Background colour, name: background, widget: color }
+              - { label: Text colour, name: text, widget: color }
+              - { label: Grey text colour, name: muted, widget: color }
+              - { label: "Highlight colour (focus outline and selection)", name: accent, widget: color }
+
+          - label: Profile
+            name: profile
+            widget: object
+            fields:
+              - { label: Full name, name: name, widget: string }
+              - { label: Big greeting text, name: hello, widget: string, hint: "Shown top-left when 'Top-left mark' is Large text." }
+              - { label: Logo image, name: logo, widget: image, required: false, hint: "Used when 'Top-left mark' is Logo image. A PNG with a transparent background works best." }
+              - { label: Intro heading, name: about_heading, widget: string }
+              - { label: Intro text, name: intro, widget: text, hint: "Two or three sentences. **bold** works." }
+              - { label: Availability line, name: availability, widget: string, required: false, hint: "Shown with a green dot. Leave empty to hide." }
+              - { label: Location, name: location, widget: string, required: false }
+              - { label: Email, name: email, widget: string }
+              - { label: LinkedIn link, name: linkedin, widget: string, required: false }
+              - { label: Instagram link, name: instagram, widget: string, required: false }
+              - { label: CV (PDF), name: cv, widget: file, required: false, media_folder: /files, public_folder: files }
+
+          - label: Menu labels
+            name: nav
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Works, name: works, widget: string }
+              - { label: About, name: about, widget: string }
+              - { label: CV, name: cv, widget: string }
+              - { label: Contact, name: contact, widget: string }
+
+          - label: Filter buttons
+            name: filters
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Show filter buttons, name: show, widget: boolean }
+              - { label: '"All" label', name: all, widget: string }
+              - { label: Business label, name: business, widget: string }
+              - { label: Design label, name: design, widget: string }
+
+          - label: What I do (tags)
+            name: services
+            widget: list
+            field: { label: Tag, name: tag, widget: string }
+
+          - label: Experience
+            name: experience
+            widget: list
+            summary: "{{fields.years}} · {{fields.role}}, {{fields.org}}"
+            hint: "Drag to reorder."
+            fields:
+              - { label: Years, name: years, widget: string, hint: "e.g. 2025 – Now" }
+              - { label: Role, name: role, widget: string }
+              - { label: Organisation, name: org, widget: string }
+
+          - label: Contact section
+            name: contact
+            widget: object
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Text, name: text, widget: text }
+
+          - label: Search & sharing
+            name: meta
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Browser tab title, name: title, widget: string }
+              - { label: Description (shown in Google results), name: description, widget: text }
+
+      # ---------------- 2. Projects ----------------
+      - name: projects
+        label: Projects
+        file: content/projects.json
+        fields:
+          - label: Projects
+            name: projects
+            widget: list
+            hint: "Drag projects to change their order on the home page."
+            summary: "{{fields.title}} — {{fields.label}}, {{fields.year}}"
+            fields:
+              - { label: Show on site, name: visible, widget: boolean, default: true }
+              - { label: Title, name: title, widget: string }
+              - { label: Web address name, name: id, widget: string, pattern: ['^[a-z0-9-]+$', 'Use lowercase letters, numbers and dashes only, e.g. jurit-maung'], hint: "Short and unique, e.g. jurit-maung. The project opens at yoursite/#/jurit-maung." }
+              - label: Category
+                name: categories
+                widget: select
+                multiple: true
+                options:
+                  - { label: Brand & Business, value: business }
+                  - { label: Design, value: design }
+              - { label: Small label next to the title, name: label, widget: string, hint: "e.g. Brand identity, Go-to-market" }
+              - { label: Year, name: year, widget: string }
+              - { label: My role, name: role, widget: string, required: false }
+              - { label: One-line summary, name: summary, widget: string, required: false, hint: "Shown in the List layout." }
+
+              - { label: Cover image, name: cover, widget: image }
+              - label: Cover shape
+                name: ratio
+                widget: select
+                options:
+                  - { label: "Portrait 4:5", value: "4/5" }
+                  - { label: "Tall 3:4", value: "3/4" }
+                  - { label: "Square 1:1", value: "1/1" }
+                  - { label: "Landscape 4:3", value: "4/3" }
+                  - { label: "Wide 3:2", value: "3/2" }
+              - label: Card size (Strip layout)
+                name: size
+                widget: select
+                options: [{ label: Small, value: S }, { label: Medium, value: M }, { label: Large, value: L }]
+              - label: Card height position (Strip and Grid layouts)
+                name: offset
+                widget: select
+                hint: "Mix these to get the staggered look."
+                options: [{ label: Top, value: top }, { label: Middle, value: middle }, { label: Low, value: low }]
+
+              - label: Text blocks
+                name: blocks
+                widget: list
+                summary: "{{fields.heading}}"
+                hint: "For business projects try: About project / Challenge / What I did / Result. For design: About / Challenge / Concept & approach. Use - at the start of a line for bullets and **word** for bold."
+                fields:
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Text, name: text, widget: text }
+
+              - label: Key numbers
+                name: metrics
+                widget: list
+                required: false
+                summary: "{{fields.value}} {{fields.label}}"
+                hint: "Shown big under the text. Leave empty for design-only projects if you have no numbers."
+                fields:
+                  - { label: Number, name: value, widget: string, hint: "e.g. 910, Rp27.3M, 15K+" }
+                  - { label: What it means, name: label, widget: string }
+
+              - label: Gallery layout
+                name: gallery_layout
+                widget: select
+                options:
+                  - { label: "Two columns (wide images span both)", value: grid }
+                  - { label: "Stacked, all full width", value: stack }
+              - label: Gallery images
+                name: gallery
+                widget: list
+                required: false
+                summary: "{{fields.caption}}"
+                fields:
+                  - { label: Image, name: image, widget: image }
+                  - { label: Caption, name: caption, widget: string, required: false }
+                  - { label: Full width, name: wide, widget: boolean, default: false }
+
+              - label: Links
+                name: links
+                widget: list
+                required: false
+                summary: "{{fields.label}}"
+                fields:
+                  - { label: Label, name: label, widget: string, hint: "e.g. See the Instagram post" }
+                  - { label: Link, name: url, widget: string }

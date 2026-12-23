@@ -1,0 +1,536 @@
+{
+  "projects": [
+    {
+      "id": "jurit-maung",
+      "title": "Jurit Maung",
+      "label": "Go-to-market",
+      "year": "2026",
+      "categories": [
+        "business"
+      ],
+      "role": "Chief Marketing Officer",
+      "summary": "Taking a student-made character brand to Gen Z commuters.",
+      "cover": "images/placeholders/jurit-maung-cover.svg",
+      "ratio": "4/5",
+      "size": "M",
+      "offset": "low",
+      "visible": true,
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "Jurit Maung is a student-run character and comic brand for Gen Z commuters in Bandung and Jakarta."
+        },
+        {
+          "heading": "Challenge",
+          "text": "Launch a brand nobody knew yet, with no ad budget, and find out what would make commuters care."
+        },
+        {
+          "heading": "What I did",
+          "text": "- Analysed **880** commuter posts on X and grouped them into four consumer archetypes\n- Planned the go-to-market: target segment, messaging, pricing and sales channels\n- Launched the brand's Instagram with character-led content\n- Ran the first booth at Ganesha Business Festival 2026\n- Pitched brand partnerships to the FDTJ and FDTB transport communities"
+        },
+        {
+          "heading": "Result",
+          "text": "The first **40 keychains** sold at the festival booth, and an MoU with FDTB is now being drafted. *Replace this with your latest status.*"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "880",
+          "label": "commuter posts analysed"
+        },
+        {
+          "value": "4",
+          "label": "consumer archetypes"
+        },
+        {
+          "value": "40",
+          "label": "keychains sold at launch"
+        },
+        {
+          "value": "1",
+          "label": "partnership MoU in progress"
+        }
+      ],
+      "gallery_layout": "grid",
+      "gallery": [
+        {
+          "image": "images/placeholders/jurit-maung-1.svg",
+          "caption": "Consumer archetype map (add a screenshot of your analysis)",
+          "wide": true
+        },
+        {
+          "image": "images/placeholders/jurit-maung-2.svg",
+          "caption": "Go-to-market plan, one key slide",
+          "wide": false
+        },
+        {
+          "image": "images/placeholders/jurit-maung-3.svg",
+          "caption": "Booth at GBF 2026",
+          "wide": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "dse-jersey",
+      "title": "Dermascalp Expert — RUN IT BACK",
+      "label": "Jersey design",
+      "year": "2026",
+      "categories": [
+        "design"
+      ],
+      "role": "Freelance graphic designer",
+      "summary": "Official jersey for ParagonCorp's Dermascalp Expert community run.",
+      "cover": "images/placeholders/dse-jersey-cover.svg",
+      "ratio": "4/5",
+      "size": "L",
+      "offset": "top",
+      "visible": true,
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "Dermascalp Expert (DSE) is a scalp-care brand from ParagonCorp. RUN IT BACK is its community fun run at TMII, Jakarta (12 December 2026)."
+        },
+        {
+          "heading": "Challenge",
+          "text": "Design a jersey that runners would want to wear again, while keeping the brand clearly visible."
+        },
+        {
+          "heading": "Concept & approach",
+          "text": "Describe your idea here: where the shapes and colours came from, and how the logo placement works on a moving body."
+        },
+        {
+          "heading": "Result",
+          "text": "Produced in **2 colourways** and worn by participants on race day."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "2",
+          "label": "colourways"
+        },
+        {
+          "value": "1",
+          "label": "community run, TMII Jakarta"
+        }
+      ],
+      "gallery_layout": "stack",
+      "gallery": [
+        {
+          "image": "images/placeholders/dse-jersey-1.svg",
+          "caption": "Jersey, front and back layouts",
+          "wide": true
+        },
+        {
+          "image": "images/placeholders/dse-jersey-2.svg",
+          "caption": "Colourway two",
+          "wide": false
+        },
+        {
+          "image": "images/placeholders/dse-jersey-3.svg",
+          "caption": "Runners on race day (credit DSE Sports Club)",
+          "wide": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "wisokto-instax",
+      "title": "Instax Wide at Wisokto",
+      "label": "Small business",
+      "year": "2024 – Now",
+      "categories": [
+        "business"
+      ],
+      "role": "Founder",
+      "summary": "An on-site instant photo service at ITB's graduation.",
+      "cover": "images/placeholders/wisokto-instax-cover.svg",
+      "ratio": "1/1",
+      "size": "S",
+      "offset": "middle",
+      "visible": true,
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "An Instax Wide photo service I started at Wisokto, ITB's October graduation celebration."
+        },
+        {
+          "heading": "Challenge",
+          "text": "Turn a busy, one-day crowd into paying customers, with film that is expensive and can't be wasted."
+        },
+        {
+          "heading": "What I did",
+          "text": "- Set the price, bought film stock and planned how the booth runs\n- Recruited and paid **2 photographers**, so we work as a team of 3\n- Sold on the spot and handled payments"
+        },
+        {
+          "heading": "Result",
+          "text": "**910 prints** sold at Rp30,000 each, about **Rp27.3 million** in sales."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "910",
+          "label": "prints sold"
+        },
+        {
+          "value": "Rp27.3M",
+          "label": "total sales"
+        },
+        {
+          "value": "3",
+          "label": "person team"
+        }
+      ],
+      "gallery_layout": "grid",
+      "gallery": [
+        {
+          "image": "images/placeholders/wisokto-instax-1.svg",
+          "caption": "The booth on graduation day",
+          "wide": true
+        },
+        {
+          "image": "images/placeholders/wisokto-instax-2.svg",
+          "caption": "Sample prints",
+          "wide": false
+        },
+        {
+          "image": "images/placeholders/wisokto-instax-3.svg",
+          "caption": "Price board or sales sheet",
+          "wide": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "ring-of-ganesha",
+      "title": "Ring of Ganesha Vol. 1",
+      "label": "Brand identity",
+      "year": "2025",
+      "categories": [
+        "design"
+      ],
+      "role": "Graphic designer",
+      "summary": "Logo and brand guideline for the first ITB boxing event.",
+      "cover": "images/placeholders/ring-of-ganesha-cover.svg",
+      "ratio": "3/4",
+      "size": "M",
+      "offset": "top",
+      "visible": true,
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "Ring of Ganesha (ROG) is a student boxing series from ITB. I worked on Vol. 1, the very first event."
+        },
+        {
+          "heading": "Challenge",
+          "text": "Create an identity from zero that feels like a real fight night, on a student budget."
+        },
+        {
+          "heading": "Concept & approach",
+          "text": "Explain the logo idea and the rules in your brand guideline (type, colours, grid)."
+        },
+        {
+          "heading": "Result",
+          "text": "The logo is still used today, and the series has grown to **15K+** Instagram followers."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "1st",
+          "label": "edition, built from zero"
+        },
+        {
+          "value": "15K+",
+          "label": "followers today"
+        }
+      ],
+      "gallery_layout": "grid",
+      "gallery": [
+        {
+          "image": "images/placeholders/ring-of-ganesha-1.svg",
+          "caption": "Logo and brand guideline pages",
+          "wide": true
+        },
+        {
+          "image": "images/placeholders/ring-of-ganesha-2.svg",
+          "caption": "Fighter cards for Instagram",
+          "wide": false
+        },
+        {
+          "image": "images/placeholders/ring-of-ganesha-3.svg",
+          "caption": "Venue design",
+          "wide": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "moto-popup",
+      "title": "moto × mompassthetorch",
+      "label": "Brand activation",
+      "year": "2026",
+      "categories": [
+        "business",
+        "design"
+      ],
+      "role": "Co-founder",
+      "summary": "Our photobooth's first pop-up, at an apparel brand's launch party.",
+      "cover": "images/placeholders/moto-popup-cover.svg",
+      "ratio": "4/5",
+      "size": "S",
+      "offset": "low",
+      "visible": true,
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "moto is an instant-film photobooth I co-founded. Our first pop-up was the photo activation for apparel brand mompassthetorch's launch party at Niima Studios, Jakarta (19 December 2026)."
+        },
+        {
+          "heading": "What I did",
+          "text": "- Pitched the collaboration to the brand\n- Designed the co-branded postcard, price poster and order cards\n- Supplied and operated the vintage cameras and planned the booth workflow"
+        },
+        {
+          "heading": "Result",
+          "text": "**50 prints** sold in one day with no paid promotion, and **50+** new Instagram followers from a follow-for-discount offer."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "50",
+          "label": "prints in one day"
+        },
+        {
+          "value": "Rp3.5M+",
+          "label": "sales"
+        },
+        {
+          "value": "50+",
+          "label": "new followers"
+        }
+      ],
+      "gallery_layout": "grid",
+      "gallery": [
+        {
+          "image": "images/placeholders/moto-popup-1.svg",
+          "caption": "The booth at Niima Studios",
+          "wide": true
+        },
+        {
+          "image": "images/placeholders/moto-popup-2.svg",
+          "caption": "Co-branded postcard",
+          "wide": false
+        },
+        {
+          "image": "images/placeholders/moto-popup-3.svg",
+          "caption": "Price poster",
+          "wide": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "itb-apparel",
+      "title": "ITB Apparel 2025",
+      "label": "Branding & social",
+      "year": "2025",
+      "categories": [
+        "design"
+      ],
+      "role": "Marketing graphic designer, KM ITB",
+      "summary": "Branding and Instagram feed for ITB's official merchandise line.",
+      "cover": "images/placeholders/itb-apparel-cover.svg",
+      "ratio": "1/1",
+      "size": "M",
+      "offset": "middle",
+      "visible": true,
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "ITB Apparel is ITB's official merchandise line, run by the student cabinet (KM ITB)."
+        },
+        {
+          "heading": "What I did",
+          "text": "Created the 2025 branding and Instagram feeds. The products themselves were designed by others."
+        },
+        {
+          "heading": "Result",
+          "text": "The merchandise line sold about **Rp300 million** in 2025."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "Rp300M",
+          "label": "merchandise sales in 2025"
+        }
+      ],
+      "gallery_layout": "grid",
+      "gallery": [
+        {
+          "image": "images/placeholders/itb-apparel-1.svg",
+          "caption": "Instagram feed overview",
+          "wide": true
+        },
+        {
+          "image": "images/placeholders/itb-apparel-2.svg",
+          "caption": "Campaign post",
+          "wide": false
+        },
+        {
+          "image": "images/placeholders/itb-apparel-3.svg",
+          "caption": "Campaign post",
+          "wide": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "gbf-2026",
+      "title": "Ganesha Business Festival 2026",
+      "label": "Creative direction",
+      "year": "2026",
+      "categories": [
+        "design"
+      ],
+      "role": "Creative Art Director",
+      "summary": "Leading a 17-person team behind the festival's visuals.",
+      "cover": "images/placeholders/gbf-2026-cover.svg",
+      "ratio": "3/4",
+      "size": "L",
+      "offset": "middle",
+      "visible": true,
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "GBF is an annual business festival and competition for high school and university students."
+        },
+        {
+          "heading": "Challenge",
+          "text": "Keep one visual identity consistent across about 120 posts, made by many designers."
+        },
+        {
+          "heading": "What I did",
+          "text": "Led a team of **17**: set the visual direction, briefed and reviewed the work, and kept the schedule."
+        },
+        {
+          "heading": "Result",
+          "text": "About **120** Instagram posts between December 2025 and July 2026."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "17",
+          "label": "people led"
+        },
+        {
+          "value": "~120",
+          "label": "Instagram posts"
+        }
+      ],
+      "gallery_layout": "grid",
+      "gallery": [
+        {
+          "image": "images/placeholders/gbf-2026-1.svg",
+          "caption": "Key visual",
+          "wide": true
+        },
+        {
+          "image": "images/placeholders/gbf-2026-2.svg",
+          "caption": "Feed overview",
+          "wide": false
+        },
+        {
+          "image": "images/placeholders/gbf-2026-3.svg",
+          "caption": "Event-day materials",
+          "wide": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "ganesha-major",
+      "title": "Ganesha Major 2026",
+      "label": "Event design",
+      "year": "2026",
+      "categories": [
+        "design"
+      ],
+      "role": "Graphic designer",
+      "summary": "All event materials for a corporate-sponsored charity golf tournament.",
+      "cover": "images/placeholders/ganesha-major-cover.svg",
+      "ratio": "4/5",
+      "size": "S",
+      "offset": "top",
+      "visible": true,
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "Ganesha Major is a charity golf tournament by ITB students, held at Parahyangan Golf on 26 April 2026, with sponsors such as Telkomsel, bank bjb and Pertamina."
+        },
+        {
+          "heading": "What I did",
+          "text": "Designed all event materials, working alone: describe the main pieces here."
+        },
+        {
+          "heading": "Result",
+          "text": "Add what happened: number of teams, sponsors or attendees."
+        }
+      ],
+      "metrics": [],
+      "gallery_layout": "stack",
+      "gallery": [
+        {
+          "image": "images/placeholders/ganesha-major-1.svg",
+          "caption": "Key visual",
+          "wide": true
+        },
+        {
+          "image": "images/placeholders/ganesha-major-2.svg",
+          "caption": "Sponsor and event materials",
+          "wide": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "sepadel",
+      "title": "SEPADEL Vol. 1",
+      "label": "Brand identity",
+      "year": "2025",
+      "categories": [
+        "design"
+      ],
+      "role": "Graphic designer",
+      "summary": "Brand guideline and feeds for a padel tournament.",
+      "cover": "images/placeholders/sepadel-cover.svg",
+      "ratio": "1/1",
+      "size": "S",
+      "offset": "low",
+      "visible": true,
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "SEPADEL is a padel tournament. I designed everything for Vol. 1, working alone."
+        },
+        {
+          "heading": "What I did",
+          "text": "Brand guideline, Instagram feeds and event materials."
+        }
+      ],
+      "metrics": [],
+      "gallery_layout": "grid",
+      "gallery": [
+        {
+          "image": "images/placeholders/sepadel-1.svg",
+          "caption": "Brand guideline",
+          "wide": true
+        },
+        {
+          "image": "images/placeholders/sepadel-2.svg",
+          "caption": "Feed",
+          "wide": false
+        }
+      ],
+      "links": []
+    }
+  ]
+}

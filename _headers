@@ -1,0 +1,6 @@
+# Cloudflare Pages: always fetch the newest content after you save in the admin page
+/content/*
+  Cache-Control: no-cache
+/admin/*
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex
