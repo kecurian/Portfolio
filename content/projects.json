@@ -18,7 +18,7 @@
       "blocks": [
         {
           "heading": "About project",
-          "text": "Jurit Maung is a student-run character and comic brand for Gen Z commuters in Bandung and Jakarta."
+          "text": "Jurit Maung is a student-run (SBM & FSRD ITB) character and comic brand for Gen Z commuters in Bandung and Jakarta."
         },
         {
           "heading": "Challenge",
@@ -30,7 +30,7 @@
         },
         {
           "heading": "Result",
-          "text": "The first **40 keychains** sold at the festival booth, and an MoU with FDTB is now being drafted. *Replace this with your latest status.*"
+          "text": "The first **40 keychains** sold at the festival booth, and an MoU with FDTB is now being drafted."
         }
       ],
       "metrics": [
@@ -54,18 +54,23 @@
       "gallery_layout": "grid",
       "gallery": [
         {
-          "image": "images/placeholders/jurit-maung-1.svg",
-          "caption": "Consumer archetype map (add a screenshot of your analysis)",
+          "image": "/images/uploads/FINAL DECK_BP1.jpg",
+          "caption": "Go-to-market plan, one key slide",
           "wide": true
         },
         {
-          "image": "images/placeholders/jurit-maung-2.svg",
-          "caption": "Go-to-market plan, one key slide",
+          "image": "/images/uploads/WhatsApp Image 2026-11-28 at 16.10.29.jpeg",
+          "caption": "Partnership pitching with FDTB",
           "wide": false
         },
         {
-          "image": "images/placeholders/jurit-maung-3.svg",
+          "image": "/images/uploads/IMG_0277.JPG",
           "caption": "Booth at GBF 2026",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/5d381899-4419-4035-b05f-877f5a956c3e.jpg",
+          "caption": "",
           "wide": false
         }
       ],
@@ -266,7 +271,7 @@
     },
     {
       "visible": true,
-      "title": "moto × mompassthetorch",
+      "title": "Moto × mompassthetorch",
       "id": "moto-popup",
       "categories": [
         "business",
