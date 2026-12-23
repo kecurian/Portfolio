@@ -1,20 +1,20 @@
 {
   "projects": [
     {
-      "id": "jurit-maung",
+      "visible": true,
       "title": "Jurit Maung",
-      "label": "Go-to-market",
-      "year": "2026",
+      "id": "jurit-maung",
       "categories": [
         "business"
       ],
+      "label": "Go-to-market",
+      "year": "2026",
       "role": "Chief Marketing Officer",
       "summary": "Taking a student-made character brand to Gen Z commuters.",
-      "cover": "images/placeholders/jurit-maung-cover.svg",
+      "cover": "/images/uploads/FEED 1 - HELLO.jpg",
       "ratio": "4/5",
       "size": "M",
       "offset": "low",
-      "visible": true,
       "blocks": [
         {
           "heading": "About project",
@@ -72,20 +72,20 @@
       "links": []
     },
     {
-      "id": "dse-jersey",
+      "visible": true,
       "title": "Dermascalp Expert — RUN IT BACK",
-      "label": "Jersey design",
-      "year": "2026",
+      "id": "dse-jersey",
       "categories": [
         "design"
       ],
+      "label": "Jersey design",
+      "year": "2026",
       "role": "Freelance graphic designer",
       "summary": "Official jersey for ParagonCorp's Dermascalp Expert community run.",
-      "cover": "images/placeholders/dse-jersey-cover.svg",
+      "cover": "/images/uploads/958104130_1163486969800042_4816606981567826142_n.jpeg",
       "ratio": "4/5",
       "size": "L",
       "offset": "top",
-      "visible": true,
       "blocks": [
         {
           "heading": "About project",
@@ -135,20 +135,20 @@
       "links": []
     },
     {
-      "id": "wisokto-instax",
+      "visible": true,
       "title": "Instax Wide at Wisokto",
-      "label": "Small business",
-      "year": "2024 – Now",
+      "id": "wisokto-instax",
       "categories": [
         "business"
       ],
+      "label": "Small business",
+      "year": "2024 – Now",
       "role": "Founder",
       "summary": "An on-site instant photo service at ITB's graduation.",
-      "cover": "images/placeholders/wisokto-instax-cover.svg",
+      "cover": "/images/uploads/a968d0ae-172f-41c4-8eb2-18f61a6c9e3b.jpg",
       "ratio": "1/1",
       "size": "S",
       "offset": "middle",
-      "visible": true,
       "blocks": [
         {
           "heading": "About project",
@@ -202,20 +202,20 @@
       "links": []
     },
     {
-      "id": "ring-of-ganesha",
+      "visible": true,
       "title": "Ring of Ganesha Vol. 1",
-      "label": "Brand identity",
-      "year": "2025",
+      "id": "ring-of-ganesha",
       "categories": [
         "design"
       ],
+      "label": "Brand identity",
+      "year": "2025",
       "role": "Graphic designer",
       "summary": "Logo and brand guideline for the first ITB boxing event.",
-      "cover": "images/placeholders/ring-of-ganesha-cover.svg",
+      "cover": "/images/uploads/POSTER REGIS ROG EXTENDED WITH NEW LOGO.jpg",
       "ratio": "3/4",
       "size": "M",
       "offset": "top",
-      "visible": true,
       "blocks": [
         {
           "heading": "About project",
@@ -265,21 +265,21 @@
       "links": []
     },
     {
-      "id": "moto-popup",
+      "visible": true,
       "title": "moto × mompassthetorch",
-      "label": "Brand activation",
-      "year": "2026",
+      "id": "moto-popup",
       "categories": [
         "business",
         "design"
       ],
+      "label": "Brand activation",
+      "year": "2026",
       "role": "Co-founder",
       "summary": "Our photobooth's first pop-up, at an apparel brand's launch party.",
-      "cover": "images/placeholders/moto-popup-cover.svg",
+      "cover": "/images/uploads/FEED 1 - COLLAB POST copy.jpg",
       "ratio": "4/5",
       "size": "S",
       "offset": "low",
-      "visible": true,
       "blocks": [
         {
           "heading": "About project",
@@ -329,20 +329,20 @@
       "links": []
     },
     {
-      "id": "itb-apparel",
+      "visible": true,
       "title": "ITB Apparel 2025",
-      "label": "Branding & social",
-      "year": "2025",
+      "id": "itb-apparel",
       "categories": [
         "design"
       ],
+      "label": "Branding & social",
+      "year": "2025",
       "role": "Marketing graphic designer, KM ITB",
       "summary": "Branding and Instagram feed for ITB's official merchandise line.",
-      "cover": "images/placeholders/itb-apparel-cover.svg",
+      "cover": "/images/uploads/503612345_18508214629015143_3532421269908321501_n.jpg",
       "ratio": "1/1",
       "size": "M",
       "offset": "middle",
-      "visible": true,
       "blocks": [
         {
           "heading": "About project",
@@ -384,20 +384,20 @@
       "links": []
     },
     {
-      "id": "gbf-2026",
+      "visible": true,
       "title": "Ganesha Business Festival 2026",
-      "label": "Creative direction",
-      "year": "2026",
+      "id": "gbf-2026",
       "categories": [
         "design"
       ],
+      "label": "Creative direction",
+      "year": "2026",
       "role": "Creative Art Director",
       "summary": "Leading a 17-person team behind the festival's visuals.",
-      "cover": "images/placeholders/gbf-2026-cover.svg",
+      "cover": "/images/uploads/611693176_18100536427839286_6995843536092106530_n.jpg",
       "ratio": "3/4",
       "size": "L",
       "offset": "middle",
-      "visible": true,
       "blocks": [
         {
           "heading": "About project",
@@ -447,20 +447,20 @@
       "links": []
     },
     {
-      "id": "ganesha-major",
+      "visible": true,
       "title": "Ganesha Major 2026",
-      "label": "Event design",
-      "year": "2026",
+      "id": "ganesha-major",
       "categories": [
         "design"
       ],
+      "label": "Event design",
+      "year": "2026",
       "role": "Graphic designer",
       "summary": "All event materials for a corporate-sponsored charity golf tournament.",
-      "cover": "images/placeholders/ganesha-major-cover.svg",
+      "cover": "/images/uploads/691856658_17880349617588558_1471873659300161870_n.jpg",
       "ratio": "4/5",
       "size": "S",
       "offset": "top",
-      "visible": true,
       "blocks": [
         {
           "heading": "About project",
@@ -492,20 +492,20 @@
       "links": []
     },
     {
-      "id": "sepadel",
+      "visible": true,
       "title": "SEPADEL Vol. 1",
-      "label": "Brand identity",
-      "year": "2025",
+      "id": "sepadel",
       "categories": [
         "design"
       ],
+      "label": "Brand identity",
+      "year": "2025",
       "role": "Graphic designer",
       "summary": "Brand guideline and feeds for a padel tournament.",
-      "cover": "images/placeholders/sepadel-cover.svg",
+      "cover": "/images/uploads/652772121_17870848050569450_4921617645975761636_n.jpg",
       "ratio": "1/1",
       "size": "S",
       "offset": "low",
-      "visible": true,
       "blocks": [
         {
           "heading": "About project",
