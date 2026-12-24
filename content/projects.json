@@ -150,7 +150,7 @@
       "year": "2024 – Now",
       "role": "Founder",
       "summary": "An on-site instant photo service at ITB's graduation.",
-      "cover": "/images/uploads/a968d0ae-172f-41c4-8eb2-18f61a6c9e3b.jpg",
+      "cover": "/images/uploads/IMG_2395_Original.jpg",
       "ratio": "1/1",
       "size": "S",
       "offset": "middle",
@@ -189,18 +189,23 @@
       "gallery_layout": "grid",
       "gallery": [
         {
-          "image": "images/placeholders/wisokto-instax-1.svg",
-          "caption": "The booth on graduation day",
+          "image": "/images/uploads/IMG_0401_Original.jpg",
+          "caption": "Sample prints",
           "wide": true
         },
         {
-          "image": "images/placeholders/wisokto-instax-2.svg",
-          "caption": "Sample prints",
+          "image": "/images/uploads/IMG_8684_Original.jpg",
+          "caption": "",
           "wide": false
         },
         {
-          "image": "images/placeholders/wisokto-instax-3.svg",
-          "caption": "Price board or sales sheet",
+          "image": "/images/uploads/IMG_0287_Original.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/a968d0ae-172f-41c4-8eb2-18f61a6c9e3b.jpg",
+          "caption": "",
           "wide": false
         }
       ],
