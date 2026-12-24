@@ -54,9 +54,19 @@
       "gallery_layout": "grid",
       "gallery": [
         {
+          "image": "/images/uploads/Frame 18.png",
+          "caption": "Jurit Maung Characters",
+          "wide": true
+        },
+        {
           "image": "/images/uploads/FINAL DECK_BP1.jpg",
           "caption": "Go-to-market plan, one key slide",
           "wide": true
+        },
+        {
+          "image": "/images/uploads/KEYCHAIN.jpg",
+          "caption": "Inhaler Holder Merchandise",
+          "wide": false
         },
         {
           "image": "/images/uploads/WhatsApp Image 2026-11-28 at 16.10.29.jpeg",
@@ -74,7 +84,12 @@
           "wide": false
         }
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Jurit Maung Instagram",
+          "url": "https://www.instagram.com/juritmaung/"
+        }
+      ]
     },
     {
       "visible": true,
@@ -102,7 +117,7 @@
         },
         {
           "heading": "Concept & approach",
-          "text": "Describe your idea here: where the shapes and colours came from, and how the logo placement works on a moving body."
+          "text": "blank"
         },
         {
           "heading": "Result",
@@ -119,21 +134,36 @@
           "label": "community run, TMII Jakarta"
         }
       ],
-      "gallery_layout": "stack",
+      "gallery_layout": "grid",
       "gallery": [
         {
-          "image": "images/placeholders/dse-jersey-1.svg",
+          "image": "/images/uploads/DSE BLUE - REFLECTIVE SEAM.jpg",
           "caption": "Jersey, front and back layouts",
           "wide": true
         },
         {
-          "image": "images/placeholders/dse-jersey-2.svg",
+          "image": "/images/uploads/DSE PINK - REFLECTIVE SEAM.jpg",
           "caption": "Colourway two",
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/Frame 1.png",
+          "caption": "",
           "wide": false
         },
         {
-          "image": "images/placeholders/dse-jersey-3.svg",
+          "image": "/images/uploads/1797478656924.jpeg",
           "caption": "Runners on race day (credit DSE Sports Club)",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/1797478655613.jpeg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/1797478662209.jpeg",
+          "caption": "",
           "wide": false
         }
       ],
@@ -141,7 +171,7 @@
     },
     {
       "visible": true,
-      "title": "Instax Wide at Wisokto",
+      "title": "Instax Wide at Wisuda Oktober/April ITB",
       "id": "wisokto-instax",
       "categories": [
         "business"
@@ -165,7 +195,7 @@
         },
         {
           "heading": "What I did",
-          "text": "- Set the price, bought film stock and planned how the booth runs\n- Recruited and paid **2 photographers**, so we work as a team of 3\n- Sold on the spot and handled payments"
+          "text": "- Set the price, bought film stock and planned how the business runs\n- Recruited and paid **2 photographers**, so we work as a team of 3\n- Sold on the spot and handled payments"
         },
         {
           "heading": "Result",
