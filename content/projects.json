@@ -292,9 +292,14 @@
       "gallery_layout": "grid",
       "gallery": [
         {
-          "image": "images/placeholders/ring-of-ganesha-1.svg",
+          "image": "/images/uploads/ROG BANNER.jpg",
           "caption": "Logo and brand guideline pages",
           "wide": true
+        },
+        {
+          "image": "/images/uploads/ROG LOGO.jpg",
+          "caption": "Logo",
+          "wide": false
         },
         {
           "image": "/images/uploads/IMG_5215_Original.jpg",
@@ -356,18 +361,28 @@
       "gallery_layout": "grid",
       "gallery": [
         {
-          "image": "images/placeholders/moto-popup-1.svg",
-          "caption": "The booth at Niima Studios",
-          "wide": true
+          "image": "/images/uploads/FEED 3.jpg",
+          "caption": "",
+          "wide": false
         },
         {
-          "image": "images/placeholders/moto-popup-2.svg",
+          "image": "/images/uploads/FEED 2 - 3.jpg",
+          "caption": "The booth at Niima Studios",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEED 2 - 10.jpg",
           "caption": "Co-branded postcard",
           "wide": false
         },
         {
-          "image": "images/placeholders/moto-popup-3.svg",
-          "caption": "Price poster",
+          "image": "/images/uploads/FEED 2 - 1.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEED 2 - 5.jpg",
+          "caption": "",
           "wide": false
         }
       ],
