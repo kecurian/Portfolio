@@ -257,7 +257,7 @@
       "year": "2025",
       "role": "Graphic designer",
       "summary": "Logo and brand guideline for the first ITB boxing event.",
-      "cover": "/images/uploads/POSTER REGIS ROG EXTENDED WITH NEW LOGO.jpg",
+      "cover": "/images/uploads/rog.jpg",
       "ratio": "3/4",
       "size": "M",
       "offset": "top",
@@ -297,13 +297,13 @@
           "wide": true
         },
         {
-          "image": "images/placeholders/ring-of-ganesha-2.svg",
+          "image": "/images/uploads/IMG_5215_Original.jpg",
           "caption": "Fighter cards for Instagram",
           "wide": false
         },
         {
-          "image": "images/placeholders/ring-of-ganesha-3.svg",
-          "caption": "Venue design",
+          "image": "/images/uploads/HCL_5_Original.jpg",
+          "caption": "The Team",
           "wide": false
         }
       ],
