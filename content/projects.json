@@ -500,7 +500,7 @@
       "cover": "/images/uploads/Slide 4_3 - 2.png",
       "ratio": "4/3",
       "size": "S",
-      "offset": "low",
+      "offset": "middle",
       "blocks": [
         {
           "heading": "About the project",
