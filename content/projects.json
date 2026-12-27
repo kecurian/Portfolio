@@ -426,22 +426,37 @@
       "gallery_layout": "grid",
       "gallery": [
         {
-          "image": "images/placeholders/itb-apparel-1.svg",
-          "caption": "Instagram feed overview",
+          "image": "/images/uploads/Slide 16_9 - 14.jpg",
+          "caption": "",
           "wide": true
         },
         {
-          "image": "images/placeholders/itb-apparel-2.svg",
-          "caption": "Campaign post",
+          "image": "/images/uploads/FEEDS 108.jpg",
+          "caption": "",
           "wide": false
         },
         {
-          "image": "images/placeholders/itb-apparel-3.svg",
-          "caption": "Campaign post",
+          "image": "/images/uploads/FEEDS 109.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS 110.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS 107.jpg",
+          "caption": "",
           "wide": false
         }
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/itb.apparel_/"
+        }
+      ]
     },
     {
       "visible": true,
@@ -489,22 +504,57 @@
       "gallery_layout": "grid",
       "gallery": [
         {
-          "image": "images/placeholders/gbf-2026-1.svg",
+          "image": "/images/uploads/59.png",
           "caption": "Key visual",
           "wide": true
         },
         {
-          "image": "images/placeholders/gbf-2026-2.svg",
-          "caption": "Feed overview",
+          "image": "/images/uploads/111.png",
+          "caption": "",
           "wide": false
         },
         {
-          "image": "images/placeholders/gbf-2026-3.svg",
-          "caption": "Event-day materials",
+          "image": "/images/uploads/FHR61272_Original.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FHR69927_Original.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS 107-1.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS 108-1.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS 109-1.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS 110-1.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/IMG_0266.JPG",
+          "caption": "",
           "wide": false
         }
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/ganeshabusinessfest/"
+        }
+      ]
     },
     {
       "visible": true,
@@ -539,17 +589,37 @@
       "gallery_layout": "stack",
       "gallery": [
         {
-          "image": "images/placeholders/ganesha-major-1.svg",
+          "image": "/images/uploads/BACKDROP UTAMA.jpg",
           "caption": "Key visual",
           "wide": true
         },
         {
-          "image": "images/placeholders/ganesha-major-2.svg",
-          "caption": "Sponsor and event materials",
+          "image": "/images/uploads/FEEDS gm.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/IGS - COUNTDOWN REGIS.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/CRC392986_Original.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/758599797_17895567693588558_5139617529045278054_n.jpg",
+          "caption": "",
           "wide": false
         }
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/ganesha.major/"
+        }
+      ]
     },
     {
       "visible": true,
@@ -580,17 +650,42 @@
       "gallery_layout": "grid",
       "gallery": [
         {
-          "image": "images/placeholders/sepadel-1.svg",
-          "caption": "Brand guideline",
+          "image": "/images/uploads/Slide 16_9 - 4.png",
+          "caption": "",
           "wide": true
         },
         {
-          "image": "images/placeholders/sepadel-2.svg",
+          "image": "/images/uploads/FEEDS sepadel.png",
           "caption": "Feed",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS sepadel-3.png",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS sepadel-1.png",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS sepadel-2.png",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/STORY 9.3.png",
+          "caption": "",
           "wide": false
         }
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/2play.sports/"
+        }
+      ]
     }
   ]
 }
