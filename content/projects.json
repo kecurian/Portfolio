@@ -390,76 +390,6 @@
     },
     {
       "visible": true,
-      "title": "ITB Apparel 2025",
-      "id": "itb-apparel",
-      "categories": [
-        "design"
-      ],
-      "label": "Branding & social",
-      "year": "2025",
-      "role": "Marketing graphic designer, KM ITB",
-      "summary": "Branding and Instagram feed for ITB's official merchandise line.",
-      "cover": "/images/uploads/503612345_18508214629015143_3532421269908321501_n.jpg",
-      "ratio": "3/4",
-      "size": "M",
-      "offset": "middle",
-      "blocks": [
-        {
-          "heading": "About project",
-          "text": "ITB Apparel is ITB's official merchandise line, run by the student cabinet (KM ITB)."
-        },
-        {
-          "heading": "What I did",
-          "text": "Created the 2025 branding and Instagram feeds. The products themselves were designed by others."
-        },
-        {
-          "heading": "Result",
-          "text": "The merchandise line sold about **Rp300 million** in 2025."
-        }
-      ],
-      "metrics": [
-        {
-          "value": "Rp300M",
-          "label": "merchandise sales in 2025"
-        }
-      ],
-      "gallery_layout": "grid",
-      "gallery": [
-        {
-          "image": "/images/uploads/Slide 16_9 - 14.jpg",
-          "caption": "",
-          "wide": true
-        },
-        {
-          "image": "/images/uploads/FEEDS 108.jpg",
-          "caption": "",
-          "wide": false
-        },
-        {
-          "image": "/images/uploads/FEEDS 109.jpg",
-          "caption": "",
-          "wide": false
-        },
-        {
-          "image": "/images/uploads/FEEDS 110.jpg",
-          "caption": "",
-          "wide": false
-        },
-        {
-          "image": "/images/uploads/FEEDS 107.jpg",
-          "caption": "",
-          "wide": false
-        }
-      ],
-      "links": [
-        {
-          "label": "Instagram",
-          "url": "https://www.instagram.com/itb.apparel_/"
-        }
-      ]
-    },
-    {
-      "visible": true,
       "title": "Ganesha Business Festival 2026",
       "id": "gbf-2026",
       "categories": [
@@ -558,68 +488,75 @@
     },
     {
       "visible": true,
-      "title": "Ganesha Major 2026",
-      "id": "ganesha-major",
+      "title": "Jurit Maung Pricing Experiment",
+      "id": "market-research",
       "categories": [
-        "design"
+        "business"
       ],
-      "label": "Event design",
-      "year": "2026",
-      "role": "Graphic designer",
-      "summary": "All event materials for a corporate-sponsored charity golf tournament.",
-      "cover": "/images/uploads/691856658_17880349617588558_1471873659300161870_n.jpg",
-      "ratio": "4/5",
+      "label": "Market research",
+      "year": "2025",
+      "role": "",
+      "summary": "",
+      "cover": "/images/uploads/Slide 4_3 - 2.png",
+      "ratio": "4/3",
       "size": "S",
-      "offset": "top",
+      "offset": "low",
       "blocks": [
         {
-          "heading": "About project",
-          "text": "Ganesha Major is a charity golf tournament by ITB students, held at Parahyangan Golf on 26 April 2026, with sponsors such as Telkomsel, bank bjb and Pertamina."
+          "heading": "About the project",
+          "text": "Before launching Jurit Maung's first product, a character phone hipper with a built-in e-money chip, we needed to know whether the chip was worth its higher cost."
         },
         {
-          "heading": "What I did",
-          "text": "Created the full visual identity for Vol. 2, working alone: a G monogram built from a golf ball and tee, a deep green and cream palette with a red flag accent, and classic serif type that fits to golf's major championships. Applied it across the key visual, the Instagram feed and event-day materials."
+          "heading": "Challenge",
+          "text": "Find out whether the e-money feature makes young commuters more likely to buy, and more willing to pay."
+        },
+        {
+          "heading": "What we did:",
+          "text": "- Ran a posttest-only control-group experiment with 111 young commuters: 48 saw the decorative hipper, 63 the e-money version.\n- Measured willingness to buy on a 5-point scale and willingness to pay in price bands, benchmarked against Sonny Angel, Smiski and Mofusand.\n- Tested the results with F-tests, t-tests and a one-proportion Z-test."
         },
         {
           "heading": "Result",
-          "text": "The tournament ran on 26 April 2026 at Parahyangan Golf, bringing together university teams from across Indonesia with sponsors including Telkomsel, bank bjb, Pertamina, Pelita Air and Komatsu."
+          "text": "People would pay more for the e-money version, but they weren't more likely to buy it, and only 36.5% would pay Rp100K or more. We recommended launching both versions at a mid-entry price of Rp89–99K while cutting production costs."
         }
       ],
-      "metrics": [],
-      "gallery_layout": "stack",
+      "metrics": [
+        {
+          "value": "111",
+          "label": "respondents"
+        },
+        {
+          "value": "36.5%",
+          "label": "would pay Rp100K+"
+        },
+        {
+          "value": "Rp89-99K",
+          "label": "recommended price"
+        }
+      ],
+      "gallery_layout": "grid",
       "gallery": [
         {
-          "image": "/images/uploads/BACKDROP UTAMA.jpg",
-          "caption": "Key visual",
-          "wide": true
-        },
-        {
-          "image": "/images/uploads/FEEDS gm.jpg",
+          "image": "/images/uploads/market-research-1.jpg",
           "caption": "",
           "wide": false
         },
         {
-          "image": "/images/uploads/IGS - COUNTDOWN REGIS.jpg",
+          "image": "/images/uploads/market-research-2.jpg",
           "caption": "",
           "wide": false
         },
         {
-          "image": "/images/uploads/CRC392986_Original.jpg",
+          "image": "/images/uploads/market-research-3.jpg",
           "caption": "",
           "wide": false
         },
         {
-          "image": "/images/uploads/758599797_17895567693588558_5139617529045278054_n.jpg",
+          "image": "/images/uploads/market-research-4.jpg",
           "caption": "",
           "wide": false
         }
       ],
-      "links": [
-        {
-          "label": "Instagram",
-          "url": "https://www.instagram.com/ganesha.major/"
-        }
-      ]
+      "links": []
     },
     {
       "visible": true,
@@ -689,78 +626,6 @@
     },
     {
       "visible": true,
-      "title": "Jurit Maung Pricing Experiment",
-      "id": "market-research",
-      "categories": [
-        "business"
-      ],
-      "label": "Market research / 2025 / Team of 3, Market Research course",
-      "year": "2025",
-      "role": "",
-      "summary": "",
-      "cover": "/images/uploads/market-research-cover.jpg",
-      "ratio": "4/3",
-      "size": "S",
-      "offset": "low",
-      "blocks": [
-        {
-          "heading": "About the project",
-          "text": "Before launching Jurit Maung's first product, a character phone hipper with a built-in e-money chip, we needed to know whether the chip was worth its higher cost."
-        },
-        {
-          "heading": "Challenge",
-          "text": "Find out whether the e-money feature makes young commuters more likely to buy, and more willing to pay."
-        },
-        {
-          "heading": "What we did:",
-          "text": "- Ran a posttest-only control-group experiment with 111 young commuters: 48 saw the decorative hipper, 63 the e-money version.\n- Measured willingness to buy on a 5-point scale and willingness to pay in price bands, benchmarked against Sonny Angel, Smiski and Mofusand.\n- Tested the results with F-tests, t-tests and a one-proportion Z-test."
-        },
-        {
-          "heading": "Result",
-          "text": "People would pay more for the e-money version, but they weren't more likely to buy it, and only 36.5% would pay Rp100K or more. We recommended launching both versions at a mid-entry price of Rp89–99K while cutting production costs."
-        }
-      ],
-      "metrics": [
-        {
-          "value": "111",
-          "label": "respondents"
-        },
-        {
-          "value": "36.5%",
-          "label": "would pay Rp100K+"
-        },
-        {
-          "value": "Rp89-99K",
-          "label": "recommended price"
-        }
-      ],
-      "gallery_layout": "grid",
-      "gallery": [
-        {
-          "image": "/images/uploads/market-research-1.jpg",
-          "caption": "",
-          "wide": false
-        },
-        {
-          "image": "/images/uploads/market-research-2.jpg",
-          "caption": "",
-          "wide": false
-        },
-        {
-          "image": "/images/uploads/market-research-3.jpg",
-          "caption": "",
-          "wide": false
-        },
-        {
-          "image": "/images/uploads/market-research-4.jpg",
-          "caption": "",
-          "wide": false
-        }
-      ],
-      "links": []
-    },
-    {
-      "visible": true,
       "title": "E-Commerce Sales Dashboard",
       "id": "ecommerce-dashboard",
       "categories": [
@@ -770,7 +635,7 @@
       "year": "2026",
       "role": "",
       "summary": "",
-      "cover": "/images/uploads/ecommerce-dashboard-cover.jpg",
+      "cover": "/images/uploads/Slide 4_3 - 3.png",
       "ratio": "4/3",
       "size": "S",
       "offset": "middle",
@@ -833,6 +698,141 @@
         {
           "label": "Tableau Dashboard",
           "url": "https://public.tableau.com/app/profile/aulianeza.heraveno/viz/MIDTERMPROJECT_BIA/DASHBOARD"
+        }
+      ]
+    },
+    {
+      "visible": true,
+      "title": "Ganesha Major 2026",
+      "id": "ganesha-major",
+      "categories": [
+        "design"
+      ],
+      "label": "Event design",
+      "year": "2026",
+      "role": "Graphic designer",
+      "summary": "All event materials for a corporate-sponsored charity golf tournament.",
+      "cover": "/images/uploads/691856658_17880349617588558_1471873659300161870_n.jpg",
+      "ratio": "4/5",
+      "size": "S",
+      "offset": "top",
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "Ganesha Major is a charity golf tournament by ITB students, held at Parahyangan Golf on 26 April 2026, with sponsors such as Telkomsel, bank bjb and Pertamina."
+        },
+        {
+          "heading": "What I did",
+          "text": "Created the full visual identity for Vol. 2, working alone: a G monogram built from a golf ball and tee, a deep green and cream palette with a red flag accent, and classic serif type that fits to golf's major championships. Applied it across the key visual, the Instagram feed and event-day materials."
+        },
+        {
+          "heading": "Result",
+          "text": "The tournament ran on 26 April 2026 at Parahyangan Golf, bringing together university teams from across Indonesia with sponsors including Telkomsel, bank bjb, Pertamina, Pelita Air and Komatsu."
+        }
+      ],
+      "metrics": [],
+      "gallery_layout": "stack",
+      "gallery": [
+        {
+          "image": "/images/uploads/BACKDROP UTAMA.jpg",
+          "caption": "Key visual",
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/FEEDS gm.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/IGS - COUNTDOWN REGIS.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/CRC392986_Original.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/758599797_17895567693588558_5139617529045278054_n.jpg",
+          "caption": "",
+          "wide": false
+        }
+      ],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/ganesha.major/"
+        }
+      ]
+    },
+    {
+      "visible": true,
+      "title": "ITB Apparel 2025",
+      "id": "itb-apparel",
+      "categories": [
+        "design"
+      ],
+      "label": "Branding & social",
+      "year": "2025",
+      "role": "Marketing graphic designer, KM ITB",
+      "summary": "Branding and Instagram feed for ITB's official merchandise line.",
+      "cover": "/images/uploads/503612345_18508214629015143_3532421269908321501_n.jpg",
+      "ratio": "3/4",
+      "size": "M",
+      "offset": "middle",
+      "blocks": [
+        {
+          "heading": "About project",
+          "text": "ITB Apparel is ITB's official merchandise line, run by the student cabinet (KM ITB)."
+        },
+        {
+          "heading": "What I did",
+          "text": "Created the 2025 branding and Instagram feeds. The products themselves were designed by others."
+        },
+        {
+          "heading": "Result",
+          "text": "The merchandise line sold about **Rp300 million** in 2025."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "Rp300M",
+          "label": "merchandise sales in 2025"
+        }
+      ],
+      "gallery_layout": "grid",
+      "gallery": [
+        {
+          "image": "/images/uploads/Slide 16_9 - 14.jpg",
+          "caption": "",
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/FEEDS 108.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS 109.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS 110.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/FEEDS 107.jpg",
+          "caption": "",
+          "wide": false
+        }
+      ],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/itb.apparel_/"
         }
       ]
     }
