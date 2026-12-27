@@ -117,7 +117,7 @@
         },
         {
           "heading": "Concept & approach",
-          "text": "blank"
+          "text": "I built the jersey on a mint-to-teal gradient broken up by a halftone dot texture, so the print feels like it's moving when the runner does. The two sleeves are different colours, one light and one dark, which makes the jersey look different from each side in race photos. The DSE logo sits small on the chest, the DSE Sports Club script runs across the upper back, and reflective seams keep runners visible in early-morning light."
         },
         {
           "heading": "Result",
@@ -153,12 +153,12 @@
         },
         {
           "image": "/images/uploads/1797478656924.jpeg",
-          "caption": "Runners on race day (credit DSE Sports Club)",
+          "caption": "Runners on race day. Photo: DSE Sports Club",
           "wide": false
         },
         {
           "image": "/images/uploads/1797478655613.jpeg",
-          "caption": "",
+          "caption": "Runners on race day. Photo: DSE Sports Club",
           "wide": false
         },
         {
@@ -272,11 +272,11 @@
         },
         {
           "heading": "Concept & approach",
-          "text": "Explain the logo idea and the rules in your brand guideline (type, colours, grid)."
+          "text": "The logo hides Ganesha, ITB's symbol, inside the name: his head and curled trunk form the O in ROG. The key visual splits the frame into two corners, orange and purple, like the red and blue corners of a boxing ring, with erupting volcanoes and a lightning crack down the middle to make it feel like a real fight night. The brand guideline sets the two corner colours, the logo rules and the type for feeds, fighter cards and venue materials."
         },
         {
           "heading": "Result",
-          "text": "The logo is still used today, and the series has grown to **15K+** Instagram followers."
+          "text": "The logo and branding concept is still used today, and the series has grown to **15K+** Instagram followers."
         }
       ],
       "metrics": [
@@ -578,11 +578,11 @@
         },
         {
           "heading": "What I did",
-          "text": "Designed all event materials, working alone: describe the main pieces here."
+          "text": "Created the full visual identity for Vol. 2, working alone: a G monogram built from a golf ball and tee, a deep green and cream palette with a red flag accent, and classic serif type that fits to golf's major championships. Applied it across the key visual, the Instagram feed and event-day materials."
         },
         {
           "heading": "Result",
-          "text": "Add what happened: number of teams, sponsors or attendees."
+          "text": "The tournament ran on 26 April 2026 at Parahyangan Golf, bringing together university teams from across Indonesia with sponsors including Telkomsel, bank bjb, Pertamina, Pelita Air and Komatsu."
         }
       ],
       "metrics": [],
@@ -684,6 +684,155 @@
         {
           "label": "Instagram",
           "url": "https://www.instagram.com/2play.sports/"
+        }
+      ]
+    },
+    {
+      "visible": true,
+      "title": "Jurit Maung Pricing Experiment",
+      "id": "market-research",
+      "categories": [
+        "business"
+      ],
+      "label": "Market research / 2025 / Team of 3, Market Research course",
+      "year": "2025",
+      "role": "",
+      "summary": "",
+      "cover": "/images/uploads/market-research-cover.jpg",
+      "ratio": "4/3",
+      "size": "S",
+      "offset": "low",
+      "blocks": [
+        {
+          "heading": "About the project",
+          "text": "Before launching Jurit Maung's first product, a character phone hipper with a built-in e-money chip, we needed to know whether the chip was worth its higher cost."
+        },
+        {
+          "heading": "Challenge",
+          "text": "Find out whether the e-money feature makes young commuters more likely to buy, and more willing to pay."
+        },
+        {
+          "heading": "What we did:",
+          "text": "- Ran a posttest-only control-group experiment with 111 young commuters: 48 saw the decorative hipper, 63 the e-money version.\n- Measured willingness to buy on a 5-point scale and willingness to pay in price bands, benchmarked against Sonny Angel, Smiski and Mofusand.\n- Tested the results with F-tests, t-tests and a one-proportion Z-test."
+        },
+        {
+          "heading": "Result",
+          "text": "People would pay more for the e-money version, but they weren't more likely to buy it, and only 36.5% would pay Rp100K or more. We recommended launching both versions at a mid-entry price of Rp89–99K while cutting production costs."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "111",
+          "label": "respondents"
+        },
+        {
+          "value": "36.5%",
+          "label": "would pay Rp100K+"
+        },
+        {
+          "value": "Rp89-99K",
+          "label": "recommended price"
+        }
+      ],
+      "gallery_layout": "grid",
+      "gallery": [
+        {
+          "image": "/images/uploads/market-research-1.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/market-research-2.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/market-research-3.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/market-research-4.jpg",
+          "caption": "",
+          "wide": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "visible": true,
+      "title": "E-Commerce Sales Dashboard",
+      "id": "ecommerce-dashboard",
+      "categories": [
+        "business"
+      ],
+      "label": "Data & analytics / 2026 / Team of 3, Business Intelligence & Analytics course",
+      "year": "2026",
+      "role": "",
+      "summary": "",
+      "cover": "/images/uploads/ecommerce-dashboard-cover.jpg",
+      "ratio": "4/3",
+      "size": "S",
+      "offset": "middle",
+      "blocks": [
+        {
+          "heading": "About the project",
+          "text": "An interactive Tableau dashboard for a global e-commerce company, built on 10,000 transactions from 2021 to 2024, for a Chief Growth Officer who wants to explore the data, not read static reports."
+        },
+        {
+          "heading": "Challenge",
+          "text": "Orders were collapsing while profit margins stayed healthy. Find out where the business was losing customers and revenue."
+        },
+        {
+          "heading": "What we did",
+          "text": "Wrote calculated fields for the return rate and for profit in a selected year.\n\nLaid out KPI scorecards, trend lines, category and region comparisons and an order-status breakdown, arranged so the summary reads first and the details follow."
+        },
+        {
+          "heading": "Result",
+          "text": "Orders dropped 53% year on year, and 28% of revenue leaked through returns and cancellations, with clothing returns at 21.7%. We recommended a VIP retention programme and better sizing guides and product photos. Recovering half of that leak would add about 14% to effective revenue."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "10,000",
+          "label": "transactions"
+        },
+        {
+          "value": "53%",
+          "label": "drop in orders found"
+        },
+        {
+          "value": "28%",
+          "label": "revenue leakage found"
+        }
+      ],
+      "gallery_layout": "grid",
+      "gallery": [
+        {
+          "image": "/images/uploads/ecommerce-dashboard-1.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/ecommerce-dashboard-2.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/ecommerce-dashboard-3.jpg",
+          "caption": "",
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/ecommerce-dashboard-4.jpg",
+          "caption": "",
+          "wide": false
+        }
+      ],
+      "links": [
+        {
+          "label": "Tableau Dashboard",
+          "url": "https://public.tableau.com/app/profile/aulianeza.heraveno/viz/MIDTERMPROJECT_BIA/DASHBOARD"
         }
       ]
     }
